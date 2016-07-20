@@ -5,3 +5,7 @@ Layout consists of the following major parts:
     * `nav` - top navigation bar = header
     * `.sl-main-content` - main page content
     * `footer` - page footer
+  * `.sl-modals` - block that contains various modals for operational needs
+    * `.sl-modal` - an  import (`<c:import>`) of a separate modal
+  * `.sl-snippets` - block that contains various snippets for operational needs
+    * `.sl-snippet` - an  import (`<c:import>`) of a separate snippet
