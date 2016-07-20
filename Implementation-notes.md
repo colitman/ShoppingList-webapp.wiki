@@ -6,3 +6,7 @@ If **Tomcat** server is used:
     `parseBodyMethods="POST, PUT"`
 
     This tells Tomcat to treat PUT requests like POST requests with respect to parsing the body.
+    
+    `<Connector connectionTimeout="20000" port="8080" protocol="HTTP/1.1" redirectPort="8443" parseBodyMethods="POST,PUT"/>`
+    
+    `<Connector SSLEnabled="true" clientAuth="false" keystoreFile="${user.home}/.keystore" keystorePass="qwerty" maxThreads="150" port="8443" protocol="org.apache.coyote.http11.Http11NioProtocol" scheme="https" secure="true" sslProtocol="TLS" parseBodyMethods="POST,PUT" />`
