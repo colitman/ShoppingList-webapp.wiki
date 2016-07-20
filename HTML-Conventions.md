@@ -1,5 +1,7 @@
 All custom element classes and/or IDs are prepended with `sl-` suffix.
 
+Given below IDs should be only assigned to those elements that are unique withing the entire page HTML.
+
 # Classes
 * 
 
